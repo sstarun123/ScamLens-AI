@@ -1,0 +1,41 @@
+{
+  "dataset": "UCI SMS Spam Collection",
+  "dataset_url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+  "cleaned_message_count": 5158,
+  "class_counts": {
+    "ham": 4516,
+    "spam": 642
+  },
+  "training_rows": 4126,
+  "testing_rows": 1032,
+  "test_size": 0.2,
+  "random_state": 42,
+  "selection_rule": "Highest spam-class F1, then spam recall, then macro F1",
+  "selected_model": "Linear SVM",
+  "results": [
+    {
+      "model": "Linear SVM",
+      "accuracy": 0.9845,
+      "spam_precision": 0.9375,
+      "spam_recall": 0.9375,
+      "spam_f1": 0.9375,
+      "macro_f1": 0.9643
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9777,
+      "spam_precision": 0.8832,
+      "spam_recall": 0.9453,
+      "spam_f1": 0.9132,
+      "macro_f1": 0.9502
+    },
+    {
+      "model": "Multinomial Naive Bayes",
+      "accuracy": 0.9758,
+      "spam_precision": 1.0,
+      "spam_recall": 0.8047,
+      "spam_f1": 0.8918,
+      "macro_f1": 0.9391
+    }
+  ]
+}

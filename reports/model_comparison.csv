@@ -1,0 +1,4 @@
+model,accuracy,spam_precision,spam_recall,spam_f1,macro_f1
+Linear SVM,0.9845,0.9375,0.9375,0.9375,0.9643
+Logistic Regression,0.9777,0.8832,0.9453,0.9132,0.9502
+Multinomial Naive Bayes,0.9758,1.0,0.8047,0.8918,0.9391
